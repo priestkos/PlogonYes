@@ -21,7 +21,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
-    "DownloadCount": 128
+    "DownloadCount": 129
   },
   {
     "Author": "PriestKos",
@@ -46,7 +46,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
-    "DownloadCount": 58
+    "DownloadCount": 59
   },
   {
     "Author": "PriestKos",
@@ -119,7 +119,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.17/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.17/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.17/latest.zip",
-    "DownloadCount": 167
+    "DownloadCount": 168
   },
   {
     "Author": "PriestKos",
@@ -142,7 +142,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.4/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.4/latest.zip",
-    "DownloadCount": 24
+    "DownloadCount": 25
   },
   {
     "Author": "PriestKos",
@@ -168,6 +168,6 @@
     "DownloadLinkInstall": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.17/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.17/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.17/latest.zip",
-    "DownloadCount": 118
+    "DownloadCount": 119
   }
 ]
