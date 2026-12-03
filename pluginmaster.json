@@ -21,7 +21,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
-    "DownloadCount": 132
+    "DownloadCount": 133
   },
   {
     "Author": "PriestKos",
@@ -46,7 +46,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
-    "DownloadCount": 62
+    "DownloadCount": 63
   },
   {
     "Author": "PriestKos",
@@ -71,7 +71,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.17/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.17/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.17/latest.zip",
-    "DownloadCount": 113
+    "DownloadCount": 116
   },
   {
     "Author": "PriestKos",
@@ -94,7 +94,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.2/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.2/latest.zip",
-    "DownloadCount": 23
+    "DownloadCount": 25
   },
   {
     "Author": "PriestKos",
@@ -119,7 +119,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.19/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.19/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.19/latest.zip",
-    "DownloadCount": 173
+    "DownloadCount": 181
   },
   {
     "Author": "PriestKos",
@@ -142,7 +142,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.4/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.4/latest.zip",
-    "DownloadCount": 28
+    "DownloadCount": 30
   },
   {
     "Author": "PriestKos",
@@ -168,6 +168,6 @@
     "DownloadLinkInstall": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.19/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.19/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.19/latest.zip",
-    "DownloadCount": 127
+    "DownloadCount": 134
   }
 ]
