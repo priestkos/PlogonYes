@@ -125,7 +125,7 @@
     "Author": "PriestKos",
     "Name": "KosHome",
     "InternalName": "KosHome",
-    "AssemblyVersion": "1.0.0.6",
+    "AssemblyVersion": "1.0.0.7",
     "Punchline": "One home for the PriestKos plugin tools.",
     "Description": "One home for the PriestKos plugin tools: Aetherpath, Calc14, Character Sync, DataCompressor, FrontlineAdvisor, GateAlert, KeyLock, NameplateOffset, Ocean Fishing, Quill14, VenueLedger and WorldClock14 as apps you switch on and off from one window.",
     "RepoUrl": "https://github.com/priestkos/KosHome",
@@ -138,11 +138,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796357380,
-    "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.6/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.6/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.6/latest.zip",
-    "DownloadCount": 36
+    "LastUpdate": 1796369255,
+    "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.7/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.7/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.7/latest.zip",
+    "DownloadCount": 40
   },
   {
     "Author": "PriestKos",
