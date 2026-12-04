@@ -21,7 +21,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.11/latest.zip",
-    "DownloadCount": 133
+    "DownloadCount": 134
   },
   {
     "Author": "PriestKos",
@@ -46,7 +46,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
-    "DownloadCount": 63
+    "DownloadCount": 64
   },
   {
     "Author": "PriestKos",
@@ -125,9 +125,9 @@
     "Author": "PriestKos",
     "Name": "KosHome",
     "InternalName": "KosHome",
-    "AssemblyVersion": "1.0.0.5",
+    "AssemblyVersion": "1.0.0.6",
     "Punchline": "One home for the PriestKos plugin tools.",
-    "Description": "One home for the PriestKos plugin tools: Aetherpath, Calc14, Character Sync, FrontlineAdvisor, GateAlert, KeyLock, NameplateOffset, Quill14, VenueLedger, Wardrobe14 and WorldClock14 as apps you switch on and off from one window.",
+    "Description": "One home for the PriestKos plugin tools: Aetherpath, Calc14, Character Sync, DataCompressor, FrontlineAdvisor, GateAlert, KeyLock, NameplateOffset, Ocean Fishing, Quill14, VenueLedger and WorldClock14 as apps you switch on and off from one window.",
     "RepoUrl": "https://github.com/priestkos/KosHome",
     "Tags": [
       "utility",
@@ -138,11 +138,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796284469,
-    "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.5/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.5/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.5/latest.zip",
-    "DownloadCount": 30
+    "LastUpdate": 1796357380,
+    "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.6/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.6/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.6/latest.zip",
+    "DownloadCount": 36
   },
   {
     "Author": "PriestKos",
