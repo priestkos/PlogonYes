@@ -142,7 +142,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.7/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.7/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.7/latest.zip",
-    "DownloadCount": 49
+    "DownloadCount": 50
   },
   {
     "Author": "PriestKos",
@@ -168,6 +168,6 @@
     "DownloadLinkInstall": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.19/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.19/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.19/latest.zip",
-    "DownloadCount": 135
+    "DownloadCount": 136
   }
 ]
