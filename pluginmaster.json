@@ -27,7 +27,7 @@
     "Author": "PriestKos",
     "Name": "FF14 Mod Manager Bridge",
     "InternalName": "FF14ModManagerBridge",
-    "AssemblyVersion": "1.0.0.3",
+    "AssemblyVersion": "1.0.0.4",
     "Punchline": "Lets the FF14 Mod Manager desktop app see your character and apply designs and mods.",
     "Description": "Companion to the FF14 Mod Manager Windows app. Answers over a local, current-user-only named pipe: who you are, which Penumbra collection is on you, and applies Glamourer designs or toggles Penumbra mods on request.",
     "RepoUrl": "https://github.com/priestkos/FF14ModManagerBridge",
@@ -42,10 +42,10 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795347971,
-    "DownloadLinkInstall": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.3/latest.zip",
+    "LastUpdate": 1796550088,
+    "DownloadLinkInstall": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.4/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.4/latest.zip",
     "DownloadCount": 66
   },
   {
