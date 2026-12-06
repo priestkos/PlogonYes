@@ -58,6 +58,14 @@ def http_error(code):
     return urllib.error.HTTPError("u", code, "err", {}, None)
 
 
+def set_limit(test, name, value):
+    """Patch a module limit for one test (also works before the limit exists, so RED is behavioural)."""
+    missing = object()
+    old = getattr(upm, name, missing)
+    setattr(upm, name, value)
+    test.addCleanup(lambda: delattr(upm, name) if old is missing else setattr(upm, name, old))
+
+
 class UpdateTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -102,6 +110,7 @@ class UpdateTests(unittest.TestCase):
                 upm.main()
             except SystemExit as e:
                 code = e.code
+        self.last_err = err.getvalue()
         return json.loads(pathlib.Path("pluginmaster.json").read_text(encoding="utf-8")), code, err.getvalue()
 
     def test_success_format(self):
@@ -210,6 +219,179 @@ class UpdateTests(unittest.TestCase):
         self.add("Good")
         out, code, _ = self.run_main(["Good"], [expected_entry("Gone"), expected_entry("Good", "0.9")])
         self.assertEqual((out, code), ([expected_entry("Good")], 0))
+
+    # --- resource bounds -------------------------------------------------
+
+    def limit(self, name, value):
+        set_limit(self, name, value)
+
+    def test_zip_member_count_limit_checked_before_zipfile(self):
+        self.limit("MAX_ZIP_MEMBERS", 5)
+        files = {"Bad.json": json.dumps(manifest("Bad"))}
+        files.update({f"f{i}.dll": "x" for i in range(10)})
+        real_zipfile = upm.ZipFile
+
+        def no_zipfile(*a, **k):
+            zf = real_zipfile(*a, **k)
+            if len(zf.infolist()) > 5:
+                raise AssertionError("ZipFile built for an archive over the member limit")
+            return zf
+        upm.ZipFile = no_zipfile
+        self.addCleanup(setattr, upm, "ZipFile", real_zipfile)
+        self.assert_kept(lambda: self.zips.__setitem__(url_for("Bad"), make_zip(files)))
+        self.assertNotIn("AssertionError", self.last_err)
+
+    def test_zip_forged_directory_count_rejected_before_zipfile(self):
+        self.limit("MAX_ZIP_MEMBERS", 5)
+        files = {"Bad.json": json.dumps(manifest("Bad")), **{f"{i}.dll": "x" for i in range(10)}}
+        blob = bytearray(make_zip(files))
+        end = blob.rfind(b"PK\x05\x06")
+        blob[end + 8:end + 12] = b"\x01\x00\x01\x00"  # lie about the count, not the directory bytes
+        self.assertEqual(len(zipfile.ZipFile(io.BytesIO(blob)).infolist()), 11)
+        original = upm.ZipFile
+        def fail_if_opened(*a, **k):
+            raise AssertionError("unvalidated central directory reached ZipFile")
+        upm.ZipFile = fail_if_opened
+        self.addCleanup(setattr, upm, "ZipFile", original)
+        with self.assertRaises(ValueError):
+            upm.read_manifest(bytes(blob))
+
+    def test_manifest_member_size_limit(self):
+        self.limit("MAX_MANIFEST_BYTES", 4096)
+        big = json.dumps(manifest("Bad", Description="d" * 10000))
+        self.assert_kept(lambda: self.zips.__setitem__(url_for("Bad"), make_zip({"Bad.json": big})))
+        self.assertIn("manifest", self.last_err)
+
+    def test_aggregate_uncompressed_size_limit(self):
+        self.limit("MAX_TOTAL_UNCOMPRESSED_BYTES", 50_000)
+        files = {"Bad.json": json.dumps(manifest("Bad"))}
+        files.update({f"f{i}.dll": "\0" * 20_000 for i in range(5)})  # highly compressible
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zf:
+            for n, d in files.items():
+                zf.writestr(n, d)
+        self.assertLess(len(buf.getvalue()), 50_000)
+        self.assert_kept(lambda: self.zips.__setitem__(url_for("Bad"), buf.getvalue()))
+        self.assertIn("uncompressed", self.last_err)
+
+    def test_manifest_nesting_depth_limit(self):
+        deep = json.dumps(manifest("Bad", Extra="@")).replace('"@"', "[" * 100 + "]" * 100)
+        self.assertEqual(json.loads(deep)["Name"], "Bad")  # parseable and complete, only too deep
+        self.assert_kept(lambda: self.zips.__setitem__(url_for("Bad"), make_zip({"Bad.json": deep})))
+        self.assertIn("depth", self.last_err)
+
+    def test_manifest_brackets_inside_strings_do_not_count(self):
+        desc = '[[[[{{{{' * 50 + '\\"[[[' + "\\\\" + '"'
+        text = json.dumps(manifest("Good", Description=desc))
+        self.add("Good", make_zip({"Good.json": text}))
+        out, code, err = self.run_main(["Good"])
+        self.assertEqual(code, 0, err)
+        self.assertEqual(out[0]["Description"], desc)
+
+    def test_all_rejected_keeps_whole_previous_manifest_bytes(self):
+        self.limit("MAX_MANIFEST_BYTES", 64)
+        prev = [expected_entry("A", "0.9"), expected_entry("B", "0.9")]
+        prev_text = json.dumps(prev, indent=2, ensure_ascii=False) + "\n"
+        pathlib.Path("pluginmaster.json").write_text(prev_text, encoding="utf-8")
+        self.add("A")
+        self.add("B")
+        out, code, err = self.run_main(["A", "B"])
+        self.assertEqual(pathlib.Path("pluginmaster.json").read_text(encoding="utf-8"), prev_text)
+        self.assertTrue(code)
+        self.assertEqual(err.count("kept previous entry"), 2, err)
+
+
+class FakeResp:
+    """Stand-in for an urlopen response; records how many body bytes were read."""
+
+    def __init__(self, total, headers=None, chunk=b"x"):
+        self.total, self.pos, self.headers, self.chunk = total, 0, headers or {}, chunk
+        self.body = None
+
+    @classmethod
+    def of(cls, data, headers=None):
+        r = cls(len(data), headers)
+        r.body = data
+        return r
+
+    def read(self, n=-1):
+        left = self.total - self.pos
+        n = left if n is None or n < 0 else min(n, left)
+        if self.body is not None:
+            out = self.body[self.pos:self.pos + n]
+        else:
+            out = self.chunk * n
+        self.pos += n
+        return out
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+class NetworkBoundTests(unittest.TestCase):
+    def setUp(self):
+        self.real_urlopen = upm.urllib.request.urlopen
+        self.addCleanup(setattr, upm.urllib.request, "urlopen", self.real_urlopen)
+
+    def serve(self, resp):
+        upm.urllib.request.urlopen = lambda *a, **k: resp
+        return resp
+
+    def limit(self, name, value):
+        set_limit(self, name, value)
+
+    def test_download_streams_and_stops_at_limit(self):
+        self.limit("MAX_ARCHIVE_BYTES", 100_000)
+        resp = self.serve(FakeResp(10_000_000))
+        with self.assertRaises(ValueError):
+            upm.download("https://example/latest.zip")
+        self.assertLessEqual(resp.pos, 100_000 + 1)
+
+    def test_download_rejects_large_content_length_without_reading(self):
+        self.limit("MAX_ARCHIVE_BYTES", 100_000)
+        resp = self.serve(FakeResp(10, {"Content-Length": "200000"}))
+        with self.assertRaises(ValueError):
+            upm.download("https://example/latest.zip")
+        self.assertEqual(resp.pos, 0)
+
+    def test_download_valid_returns_exact_bytes(self):
+        data = os.urandom(300_000)
+        self.serve(FakeResp.of(data, {"Content-Length": str(len(data))}))
+        self.assertEqual(upm.download("https://example/latest.zip"), data)
+
+    def test_api_get_streams_and_stops_at_limit(self):
+        self.limit("MAX_API_BYTES", 50_000)
+        resp = self.serve(FakeResp(5_000_000, chunk=b" "))
+        with self.assertRaises(ValueError):
+            upm.api_get("https://api.github.com/x")
+        self.assertLessEqual(resp.pos, 50_000 + 1)
+
+    def test_api_get_rejects_deep_nesting(self):
+        self.serve(FakeResp.of(b"[" * 200 + b"]" * 200))
+        with self.assertRaises(ValueError) as cm:
+            upm.api_get("https://api.github.com/x")
+        self.assertIn("depth", str(cm.exception))
+
+    def test_api_get_rejects_recursion_bomb_before_parse(self):
+        self.serve(FakeResp.of(b"[" * 1_000_000))
+        with self.assertRaises(ValueError) as cm:
+            upm.api_get("https://api.github.com/x")
+        self.assertIn("depth", str(cm.exception))
+
+    def test_api_get_valid(self):
+        doc = {"published_at": "x", "assets": [{"name": "latest.zip", "body": "[[{{\\\"]]"}]}
+        self.serve(FakeResp.of(json.dumps(doc).encode()))
+        self.assertEqual(upm.api_get("https://api.github.com/x"), doc)
+
+    def test_json_depth_scanner(self):
+        ok = [b'{"a": [1, {"b": "]]]]"}]}', b'"\\"[[[["', b'["\\\\", [[]]]', b"[]", b"1"]
+        for t in ok:
+            self.assertLessEqual(upm.json_depth(t.decode()), 4, t)
+        self.assertEqual(upm.json_depth('[[["]]]"]]]'), 3)
+        self.assertEqual(upm.json_depth('{"k\\"": {"v": "\\\\"}}'), 2)
 
 
 if __name__ == "__main__":
