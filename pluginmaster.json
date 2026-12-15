@@ -21,7 +21,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.13/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.13/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.13/latest.zip",
-    "DownloadCount": 162
+    "DownloadCount": 163
   },
   {
     "Author": "PriestKos",
@@ -46,7 +46,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.6/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.6/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.6/latest.zip",
-    "DownloadCount": 87
+    "DownloadCount": 88
   },
   {
     "Author": "PriestKos",
@@ -71,7 +71,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
-    "DownloadCount": 128
+    "DownloadCount": 129
   },
   {
     "Author": "PriestKos",
@@ -96,15 +96,15 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
-    "DownloadCount": 201
+    "DownloadCount": 202
   },
   {
     "Author": "PriestKos",
     "Name": "KosHome",
     "InternalName": "KosHome",
-    "AssemblyVersion": "1.0.0.8",
+    "AssemblyVersion": "1.0.0.9",
     "Punchline": "One home for the PriestKos plugin tools.",
-    "Description": "One home for the PriestKos plugin tools: Aetherpath, Calc14, Character Sync, DataCompressor, FrontlineAdvisor, GateAlert, KeyLock, NameplateOffset, Ocean Fishing, Quill14, VenueLedger and WorldClock14 as apps you switch on and off from one window.",
+    "Description": "One home for the PriestKos plugin tools: Aetherpath, Calc14, Character Sync, DataCompressor, FrontlineAdvisor, GateAlert, Inventory Search Bar, KeyLock, NameplateOffset, Ocean Fishing, Quill14, VenueLedger and WorldClock14 as apps you switch on and off from one window.",
     "RepoUrl": "https://github.com/priestkos/KosHome",
     "Tags": [
       "utility",
@@ -115,10 +115,10 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796665014,
-    "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.8/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.8/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.8/latest.zip",
+    "LastUpdate": 1797332506,
+    "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.9/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.9/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.9/latest.zip",
     "DownloadCount": 71
   },
   {
