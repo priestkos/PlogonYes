@@ -3,7 +3,7 @@
     "Author": "PriestKos",
     "Name": "Babel14",
     "InternalName": "Babel14",
-    "AssemblyVersion": "0.1.0.12",
+    "AssemblyVersion": "0.1.0.13",
     "Punchline": "Two-way chat translation powered by an LLM.",
     "Description": "Translate incoming and outgoing chat between languages using an LLM API. Toggle with /babel.",
     "RepoUrl": "https://github.com/priestkos/Babel14",
@@ -17,17 +17,17 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796679035,
-    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.12/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.12/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.12/latest.zip",
-    "DownloadCount": 160
+    "LastUpdate": 1797254458,
+    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.13/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.13/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.13/latest.zip",
+    "DownloadCount": 162
   },
   {
     "Author": "PriestKos",
     "Name": "FF14 Mod Manager Bridge",
     "InternalName": "FF14ModManagerBridge",
-    "AssemblyVersion": "1.0.0.5",
+    "AssemblyVersion": "1.0.0.6",
     "Punchline": "Lets the FF14 Mod Manager desktop app see your character and apply designs and mods.",
     "Description": "Companion to the FF14 Mod Manager Windows app. Answers over a local, current-user-only named pipe: who you are, which Penumbra collection is on you, and applies Glamourer designs or toggles Penumbra mods on request.",
     "RepoUrl": "https://github.com/priestkos/FF14ModManagerBridge",
@@ -42,17 +42,17 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796679120,
-    "DownloadLinkInstall": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.5/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.5/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.5/latest.zip",
-    "DownloadCount": 84
+    "LastUpdate": 1797254509,
+    "DownloadLinkInstall": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.6/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.6/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/FF14ModManagerBridge/releases/download/v1.0.0.6/latest.zip",
+    "DownloadCount": 87
   },
   {
     "Author": "PriestKos",
     "Name": "HuntAlerts",
     "InternalName": "HuntAlerts",
-    "AssemblyVersion": "1.4.1.20",
+    "AssemblyVersion": "1.4.1.21",
     "Punchline": "Notifies you when hunt trains are starting soon\nSupports NA/EU/OCE/JP",
     "Description": "Notifies you when hunt trains are starting soon\nSupports NA/EU/OCE/JP\n\nPrivate-use fork by PriestKos. Original plugin and idea by Asuna (https://projects.gamba.pro/Asuna/huntalerts) - do not use this fork, use https://puni.sh/api/repository/asuna instead.",
     "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
@@ -67,17 +67,17 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797186926,
-    "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.20/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.20/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.20/latest.zip",
-    "DownloadCount": 125
+    "LastUpdate": 1797254478,
+    "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
+    "DownloadCount": 128
   },
   {
     "Author": "PriestKos",
     "Name": "Inventory Search Bar",
     "InternalName": "InventorySearchBar",
-    "AssemblyVersion": "1.9.8.4",
+    "AssemblyVersion": "1.9.8.5",
     "Punchline": "Adds a search bar directly in the inventory window to filter items.",
     "Description": "Supports different types of filters to be able to find items by name, type, supported job or level requirements.\n\nSupported Inventories:\n\t- Character Inventory\n\t- Chocobo Saddlebags\n\t- Retainer Inventory\n\t- Armoury",
     "RepoUrl": "https://github.com/caitlyn-gg/InventorySearchBar",
@@ -90,17 +90,17 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797153543,
-    "DownloadLinkInstall": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.4/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.4/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.4/latest.zip",
-    "DownloadCount": 30
+    "LastUpdate": 1797254575,
+    "DownloadLinkInstall": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/InventorySearchBar/releases/download/v1.9.8.5/latest.zip",
+    "DownloadCount": 32
   },
   {
     "Author": "PriestKos",
     "Name": "KeyboundAssist",
     "InternalName": "KeyboundAssist",
-    "AssemblyVersion": "0.1.0.20",
+    "AssemblyVersion": "0.1.0.21",
     "Punchline": "Fills the Keybound Brawler prompt for you; you press Enter.",
     "Description": "For research use only. Reads the enemy prompts in the Keybound Brawler duty and writes one into the activity's own text field (the shortest prompt by default, or the nearest enemy, or a threat-based kill order; a barrier word always comes first), one character at a time, stopping as soon as the word is complete. It never sends a keystroke: the player presses Enter to submit each word, and typing pauses while the duty prohibits input. An optional setting, off by default, sends the finished word itself after a randomised delay.",
     "RepoUrl": "https://github.com/priestkos/KeyboundAssist",
@@ -115,11 +115,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796665083,
-    "DownloadLinkInstall": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.20/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.20/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.20/latest.zip",
-    "DownloadCount": 197
+    "LastUpdate": 1797254522,
+    "DownloadLinkInstall": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
+    "DownloadCount": 201
   },
   {
     "Author": "PriestKos",
@@ -142,7 +142,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.8/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.8/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.8/latest.zip",
-    "DownloadCount": 69
+    "DownloadCount": 71
   },
   {
     "Author": "PriestKos",
@@ -168,6 +168,6 @@
     "DownloadLinkInstall": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.20/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.20/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/StripDeathroll14/releases/download/v0.1.0.20/latest.zip",
-    "DownloadCount": 150
+    "DownloadCount": 152
   }
 ]
