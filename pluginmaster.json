@@ -50,31 +50,6 @@
   },
   {
     "Author": "PriestKos",
-    "Name": "KeyboundAssist",
-    "InternalName": "KeyboundAssist",
-    "AssemblyVersion": "0.1.0.21",
-    "Punchline": "Fills the Keybound Brawler prompt for you; you press Enter.",
-    "Description": "For research use only. Reads the enemy prompts in the Keybound Brawler duty and writes one into the activity's own text field (the shortest prompt by default, or the nearest enemy, or a threat-based kill order; a barrier word always comes first), one character at a time, stopping as soon as the word is complete. It never sends a keystroke: the player presses Enter to submit each word, and typing pauses while the duty prohibits input. An optional setting, off by default, sends the finished word itself after a randomised delay.",
-    "RepoUrl": "https://github.com/priestkos/KeyboundAssist",
-    "Tags": [
-      "keybound brawler",
-      "typing",
-      "gold saucer",
-      "assist"
-    ],
-    "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/priestkos/KeyboundAssist/main/images/icon.png",
-    "ApplicableVersion": "any",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "LastUpdate": 1797254522,
-    "DownloadLinkInstall": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/KeyboundAssist/releases/download/v0.1.0.21/latest.zip",
-    "DownloadCount": 206
-  },
-  {
-    "Author": "PriestKos",
     "Name": "KosHome",
     "InternalName": "KosHome",
     "AssemblyVersion": "1.0.0.11",
