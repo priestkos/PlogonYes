@@ -1,6 +1,34 @@
 [
   {
     "Author": "PriestKos",
+    "Name": "Atlas14",
+    "InternalName": "Atlas14",
+    "AssemblyVersion": "0.1.0.0",
+    "Punchline": "A flat, minimal map with search, filters, travel cards, world pins and Lifestream buttons.",
+    "Description": "Replaces the in-game map with a flat ImGui map: search, filters and presets, travel cards, world pins, per-icon settings, Lifestream buttons, window presets and many small QoL tweaks. Open with /atlas.",
+    "RepoUrl": "https://github.com/priestkos/Atlas14",
+    "Tags": [
+      "map",
+      "mapping",
+      "overlay",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/priestkos/Atlas14/main/images/icon.png",
+    "CategoryTags": [
+      "ui"
+    ],
+    "ApplicableVersion": "any",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797492997,
+    "DownloadLinkInstall": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.0/latest.zip",
+    "DownloadCount": 0
+  },
+  {
+    "Author": "PriestKos",
     "Name": "Babel14",
     "InternalName": "Babel14",
     "AssemblyVersion": "0.1.0.14",
