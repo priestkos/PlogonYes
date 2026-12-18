@@ -31,9 +31,9 @@
     "Author": "PriestKos",
     "Name": "Babel14",
     "InternalName": "Babel14",
-    "AssemblyVersion": "0.1.0.14",
+    "AssemblyVersion": "0.1.0.15",
     "Punchline": "Two-way chat translation powered by an LLM.",
-    "Description": "Translate incoming and outgoing chat between languages using an LLM API, with a tone picker for your own lines, a built-in phrasebook and a translation memory so common and repeated lines need no request, and an optional relay to Discord Bridge. Toggle with /babel.",
+    "Description": "Translate incoming and outgoing chat between languages using an LLM API, shown in the plugin's own window so game chat stays uncluttered, with requests paced by a rate limit, a tone picker for your own lines, a built-in phrasebook and a translation memory so common and repeated lines need no request, and an optional relay to Discord Bridge. Toggle with /babel.",
     "RepoUrl": "https://github.com/priestkos/Babel14",
     "Tags": [
       "chat",
@@ -45,10 +45,10 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797432169,
-    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.14/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.14/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.14/latest.zip",
+    "LastUpdate": 1797616560,
+    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.15/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.15/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.15/latest.zip",
     "DownloadCount": 174
   },
   {
