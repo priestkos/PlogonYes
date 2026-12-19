@@ -31,9 +31,9 @@
     "Author": "PriestKos",
     "Name": "Babel14",
     "InternalName": "Babel14",
-    "AssemblyVersion": "0.1.0.16",
+    "AssemblyVersion": "0.1.0.17",
     "Punchline": "Two-way chat translation powered by an LLM.",
-    "Description": "Translate incoming and outgoing chat between languages using an LLM API, shown in the plugin's own window so game chat stays uncluttered, with requests paced by a rate limit, a tone picker for your own lines, a built-in phrasebook and a translation memory so common and repeated lines need no request, and an optional relay to Discord Bridge. Toggle with /babel.",
+    "Description": "Translate incoming and outgoing chat between languages using an LLM API, shown in the plugin's own window so game chat stays uncluttered, with requests paced by a rate limit, a tone picker for your own lines, romaji under the Japanese side, a built-in phrasebook of common FFXIV lines you can pick from and a translation memory (with a viewer of the last 100 saved lines) so common and repeated lines need no request, and an optional relay to Discord Bridge. Toggle with /babel.",
     "RepoUrl": "https://github.com/priestkos/Babel14",
     "Tags": [
       "chat",
@@ -45,10 +45,10 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797682000,
-    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.16/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.16/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.16/latest.zip",
+    "LastUpdate": 1797712010,
+    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.17/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.17/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.17/latest.zip",
     "DownloadCount": 183
   },
   {
@@ -97,7 +97,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.11/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.11/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.11/latest.zip",
-    "DownloadCount": 91
+    "DownloadCount": 92
   },
   {
     "Author": "PriestKos",
