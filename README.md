@@ -13,3 +13,4 @@ In game open /xlsettings, Experimental, Custom Plugin Repositories, paste `https
 - [HuntAlerts](https://github.com/priestkos/HuntAlerts) — Notifies you when hunt trains are starting soon and when S ranks are found, with optional relay into chat.
 - [StripDeathroll14](https://github.com/priestkos/StripDeathroll14) — Strip Deathroll host helper: turn order, roll calls, wrong-roll alerts, lives and round history.
 - [Atlas14](https://github.com/priestkos/Atlas14) — A flat, minimal map with search, filters, travel cards, world pins and Lifestream buttons.
+- [Doorbell14](https://github.com/priestkos/Doorbell14) — Venue door log: who came in, who left and how often, with an Echo line for each.
