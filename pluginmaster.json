@@ -55,9 +55,9 @@
     "Author": "PriestKos",
     "Name": "Doorbell14",
     "InternalName": "Doorbell14",
-    "AssemblyVersion": "0.4.0.0",
+    "AssemblyVersion": "0.5.0.0",
     "Punchline": "Venue door log: who came in, who left and how often, with an Echo line for each.",
-    "Description": "A door log for venues: who came into the house you are in, who left, and how often, with an Echo line for each. Venue opens keep a guest list and event log per night under History, with CSV export. VIPs and friends get a coloured line, staff are counted apart, first-time and returning guests are marked, and a headcount graph is included. An optional game chime can be picked per kind of person (VIPs, friends, other guests, staff), and you can log your own arrivals and departures to try the lines on yourself. No hooks, no network, nothing is ever sent to other players. /db14 opens the window.",
+    "Description": "A door log for venues: who came into the house you are in, who left, and how often, with an Echo line for each. Venue opens keep a guest list and event log per night under History, with CSV export. VIPs and friends get a coloured line, staff are counted apart, first-time and returning guests are marked, and a headcount graph is included. An optional game chime can be picked per kind of person (VIPs, friends, other guests, staff), and you can log your own arrivals and departures to try the lines on yourself. With KosHome's Venue Ledger, opens are named after the ledger venue at their address, a house can be added to the ledger, and you get a reminder when your venue's hours start. No hooks, no network, nothing is ever sent to other players. /db14 opens the window.",
     "RepoUrl": "https://github.com/priestkos/Doorbell14",
     "Tags": [
       "venue",
@@ -72,11 +72,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797781781,
-    "DownloadLinkInstall": "https://github.com/priestkos/Doorbell14/releases/download/v0.4.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Doorbell14/releases/download/v0.4.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Doorbell14/releases/download/v0.4.0.0/latest.zip",
-    "DownloadCount": 3
+    "LastUpdate": 1797786438,
+    "DownloadLinkInstall": "https://github.com/priestkos/Doorbell14/releases/download/v0.5.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Doorbell14/releases/download/v0.5.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Doorbell14/releases/download/v0.5.0.0/latest.zip",
+    "DownloadCount": 5
   },
   {
     "Author": "PriestKos",
@@ -107,7 +107,7 @@
     "Author": "PriestKos",
     "Name": "KosHome",
     "InternalName": "KosHome",
-    "AssemblyVersion": "1.0.0.11",
+    "AssemblyVersion": "1.0.0.12",
     "Punchline": "One home for the PriestKos plugin tools.",
     "Description": "One home for the PriestKos plugin tools: Aetherpath, Calc14, Character Sync, DataCompressor, FrontlineAdvisor, GateAlert, Inventory Search Bar, KeyLock, NameplateOffset, Ocean Fishing, Quill14, VenueLedger and WorldClock14 as apps you switch on and off from one window.",
     "RepoUrl": "https://github.com/priestkos/KosHome",
@@ -120,11 +120,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797433253,
-    "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.11/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.11/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.11/latest.zip",
-    "DownloadCount": 92
+    "LastUpdate": 1797786466,
+    "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.12/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.12/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.12/latest.zip",
+    "DownloadCount": 94
   },
   {
     "Author": "PriestKos",
