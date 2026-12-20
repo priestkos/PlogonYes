@@ -14,3 +14,4 @@ In game open /xlsettings, Experimental, Custom Plugin Repositories, paste `https
 - [StripDeathroll14](https://github.com/priestkos/StripDeathroll14) — Strip Deathroll host helper: turn order, roll calls, wrong-roll alerts, lives and round history.
 - [Atlas14](https://github.com/priestkos/Atlas14) — A flat, minimal map with search, filters, travel cards, world pins and Lifestream buttons.
 - [Doorbell14](https://github.com/priestkos/Doorbell14) — Venue door log: who came in, who left and how often, with an Echo line for each.
+- [PartyFinder14](https://github.com/priestkos/PartyFinder14) — Party Finder presets, remembered listings and a keep-alive that renews your listing before it expires.
