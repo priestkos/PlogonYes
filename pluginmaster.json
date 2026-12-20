@@ -128,6 +128,32 @@
   },
   {
     "Author": "PriestKos",
+    "Name": "PartyFinder14",
+    "InternalName": "PartyFinder14",
+    "AssemblyVersion": "0.2.0.0",
+    "Punchline": "Party Finder presets, remembered listings and a keep-alive that renews your listing before it expires.",
+    "Description": "Party Finder helper. Saves the Recruitment Criteria as presets (with comment templates and phrase chips) and remembers every listing you post. Fill opens the Recruitment Criteria on a preset and you press Recruit Members; one-click posting is an option that starts off. Refresh now renews your listing (Edit, Apply Changes, then reads the timer back), and keep-alive does the same at a random point 45-105 s before expiry, with a session limit of 3 hours (6 at most). After a disconnect or data-centre travel it offers to recreate your listing. It presses the game's own buttons at a person's pace and never hooks game functions. Open with /pf14.",
+    "RepoUrl": "https://github.com/priestkos/PartyFinder14",
+    "Tags": [
+      "party finder",
+      "pf",
+      "recruitment",
+      "presets",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/priestkos/PartyFinder14/main/images/icon.png",
+    "ApplicableVersion": "any",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797786763,
+    "DownloadLinkInstall": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
+    "DownloadCount": 2
+  },
+  {
+    "Author": "PriestKos",
     "Name": "StripDeathroll14",
     "InternalName": "StripDeathroll14",
     "AssemblyVersion": "0.1.0.20",
