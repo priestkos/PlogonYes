@@ -124,7 +124,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.12/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.12/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.12/latest.zip",
-    "DownloadCount": 97
+    "DownloadCount": 98
   },
   {
     "Author": "PriestKos",
@@ -150,7 +150,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
-    "DownloadCount": 4
+    "DownloadCount": 6
   },
   {
     "Author": "PriestKos",
