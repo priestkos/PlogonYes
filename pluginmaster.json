@@ -3,7 +3,7 @@
     "Author": "PriestKos",
     "Name": "Atlas14",
     "InternalName": "Atlas14",
-    "AssemblyVersion": "0.1.0.1",
+    "AssemblyVersion": "0.1.0.2",
     "Punchline": "A flat, minimal map with search, filters, travel cards, world pins and Lifestream buttons.",
     "Description": "Replaces the in-game map with a flat ImGui map: search, filters and presets, travel cards, world pins, per-icon settings, Lifestream buttons, window presets and many small QoL tweaks. Open with /atlas.",
     "RepoUrl": "https://github.com/priestkos/Atlas14",
@@ -21,17 +21,17 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797926359,
-    "DownloadLinkInstall": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.1/latest.zip",
-    "DownloadCount": 17
+    "LastUpdate": 1797948646,
+    "DownloadLinkInstall": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.2/latest.zip",
+    "DownloadCount": 18
   },
   {
     "Author": "PriestKos",
     "Name": "Babel14",
     "InternalName": "Babel14",
-    "AssemblyVersion": "0.1.0.17",
+    "AssemblyVersion": "0.1.0.18",
     "Punchline": "Two-way chat translation powered by an LLM.",
     "Description": "Translate incoming and outgoing chat between languages using an LLM API, shown in the plugin's own window so game chat stays uncluttered, with requests paced by a rate limit, a tone picker for your own lines, romaji under the Japanese side, a built-in phrasebook of common FFXIV lines you can pick from and a translation memory (with a viewer of the last 100 saved lines) so common and repeated lines need no request, and an optional relay to Discord Bridge. Toggle with /babel.",
     "RepoUrl": "https://github.com/priestkos/Babel14",
@@ -45,11 +45,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797712010,
-    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.17/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.17/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.17/latest.zip",
-    "DownloadCount": 193
+    "LastUpdate": 1797948670,
+    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
+    "DownloadCount": 194
   },
   {
     "Author": "PriestKos",
@@ -83,7 +83,7 @@
     "Author": "PriestKos",
     "Name": "DataCompressor",
     "InternalName": "DataCompressor",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.0.1",
     "Punchline": "Shrinks your Penumbra mods' textures after a preview, and backs up every file it replaces.",
     "Description": "Shrinks the textures of your installed Penumbra mods, one mod at a time, after a preview, with a backup of every file it replaces in a folder you choose. Plain diffuse and normal textures become BC7 through Penumbra's own converter; already-compressed textures, masks, ID maps, body and face textures (while Protect body is on) and anything outside chara/ are left alone. Each file is checked, backed up and replaced in one step; Restore per mod or all. New installs: do nothing (default), ask, or compress automatically. /dcomp opens the window.",
     "RepoUrl": "https://github.com/priestkos/DataCompressor",
@@ -99,17 +99,17 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797880125,
-    "DownloadLinkInstall": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.0/latest.zip",
-    "DownloadCount": 4
+    "LastUpdate": 1797948689,
+    "DownloadLinkInstall": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.1/latest.zip",
+    "DownloadCount": 5
   },
   {
     "Author": "PriestKos",
     "Name": "Doorbell14",
     "InternalName": "Doorbell14",
-    "AssemblyVersion": "0.6.0.0",
+    "AssemblyVersion": "0.6.0.1",
     "Punchline": "Venue door log: who came in, who left and how often, with an Echo line for each.",
     "Description": "A door log for venues: who came into the house you are in, who left, and how often, with an Echo line for each. Venue opens keep a guest list and event log per night under History, with CSV export. VIPs and friends get a coloured line, staff are counted apart, first-time and returning guests are marked, and a headcount graph is included. An optional game chime can be picked per kind of person (VIPs, friends, other guests, staff), and you can log your own arrivals and departures to try the lines on yourself. With the VenueLedger plugin, opens are named after the ledger venue at their address, a house can be added to the ledger, and you get a reminder when your venue's hours start. No hooks, no network, nothing is ever sent to other players. /db14 opens the window.",
     "RepoUrl": "https://github.com/priestkos/Doorbell14",
@@ -126,17 +126,17 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797880309,
-    "DownloadLinkInstall": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.0/latest.zip",
-    "DownloadCount": 14
+    "LastUpdate": 1797948658,
+    "DownloadLinkInstall": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.1/latest.zip",
+    "DownloadCount": 15
   },
   {
     "Author": "PriestKos",
     "Name": "HuntAlerts",
     "InternalName": "HuntAlerts",
-    "AssemblyVersion": "1.4.1.21",
+    "AssemblyVersion": "1.4.1.22",
     "Punchline": "Notifies you when hunt trains are starting soon\nSupports NA/EU/OCE/JP",
     "Description": "Notifies you when hunt trains are starting soon\nSupports NA/EU/OCE/JP\n\nPrivate-use fork by PriestKos. Original plugin and idea by Asuna (https://projects.gamba.pro/Asuna/huntalerts) - do not use this fork, use https://puni.sh/api/repository/asuna instead.",
     "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
@@ -151,11 +151,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797254478,
-    "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.21/latest.zip",
-    "DownloadCount": 133
+    "LastUpdate": 1797948705,
+    "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
+    "DownloadCount": 134
   },
   {
     "Author": "PriestKos",
@@ -178,7 +178,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.14/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.14/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.14/latest.zip",
-    "DownloadCount": 113
+    "DownloadCount": 114
   },
   {
     "Author": "PriestKos",
