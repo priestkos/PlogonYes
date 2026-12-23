@@ -25,7 +25,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.2/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.2/latest.zip",
-    "DownloadCount": 18
+    "DownloadCount": 20
   },
   {
     "Author": "PriestKos",
@@ -49,7 +49,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
-    "DownloadCount": 194
+    "DownloadCount": 197
   },
   {
     "Author": "PriestKos",
@@ -77,7 +77,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/CharacterSync14/releases/download/v1.0.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/CharacterSync14/releases/download/v1.0.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/CharacterSync14/releases/download/v1.0.0.0/latest.zip",
-    "DownloadCount": 4
+    "DownloadCount": 5
   },
   {
     "Author": "PriestKos",
@@ -103,7 +103,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/DataCompressor/releases/download/v1.0.0.1/latest.zip",
-    "DownloadCount": 5
+    "DownloadCount": 7
   },
   {
     "Author": "PriestKos",
@@ -130,7 +130,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Doorbell14/releases/download/v0.6.0.1/latest.zip",
-    "DownloadCount": 15
+    "DownloadCount": 17
   },
   {
     "Author": "PriestKos",
@@ -155,7 +155,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
-    "DownloadCount": 134
+    "DownloadCount": 135
   },
   {
     "Author": "PriestKos",
@@ -178,7 +178,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.14/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.14/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/KosHome/releases/download/v1.0.0.14/latest.zip",
-    "DownloadCount": 114
+    "DownloadCount": 115
   },
   {
     "Author": "PriestKos",
@@ -204,7 +204,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/PartyFinder14/releases/download/v0.2.0.0/latest.zip",
-    "DownloadCount": 10
+    "DownloadCount": 11
   },
   {
     "Author": "PriestKos",
@@ -230,7 +230,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Quill14/releases/download/v1.0.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Quill14/releases/download/v1.0.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Quill14/releases/download/v1.0.0.0/latest.zip",
-    "DownloadCount": 5
+    "DownloadCount": 6
   },
   {
     "Author": "PriestKos",
