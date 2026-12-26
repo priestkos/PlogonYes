@@ -19,3 +19,4 @@ In game open /xlsettings, Experimental, Custom Plugin Repositories, paste `https
 - [VenueLedger](https://github.com/priestkos/VenueLedger) — Every venue you know, on one clock.
 - [DataCompressor](https://github.com/priestkos/DataCompressor) — Shrinks your Penumbra mods' textures after a preview, and backs up every file it replaces.
 - [CharacterSync14](https://github.com/priestkos/CharacterSync14) — Every character uses your main character's hotbars, macros, keybinds and settings.
+- [MapParty14](https://github.com/priestkos/MapParty14) — Treasure map tracker for parties: maps, portals, final rooms, Thief's Maps, history and achievements.
