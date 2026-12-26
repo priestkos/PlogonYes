@@ -25,13 +25,13 @@
     "DownloadLinkInstall": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.3/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.3/latest.zip",
-    "DownloadCount": 25
+    "DownloadCount": 26
   },
   {
     "Author": "PriestKos",
     "Name": "Babel14",
     "InternalName": "Babel14",
-    "AssemblyVersion": "0.1.0.18",
+    "AssemblyVersion": "0.1.0.19",
     "Punchline": "Two-way chat translation powered by an LLM.",
     "Description": "Translate incoming and outgoing chat between languages using an LLM API, shown in the plugin's own window so game chat stays uncluttered, with requests paced by a rate limit, a tone picker for your own lines, romaji under the Japanese side, a built-in phrasebook of common FFXIV lines you can pick from and a translation memory (with a viewer of the last 100 saved lines) so common and repeated lines need no request, and an optional relay to Discord Bridge. Toggle with /babel.",
     "RepoUrl": "https://github.com/priestkos/Babel14",
@@ -45,11 +45,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797948670,
-    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.18/latest.zip",
-    "DownloadCount": 199
+    "LastUpdate": 1798286983,
+    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.19/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.19/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.19/latest.zip",
+    "DownloadCount": 200
   },
   {
     "Author": "PriestKos",
@@ -136,7 +136,7 @@
     "Author": "PriestKos",
     "Name": "HuntAlerts",
     "InternalName": "HuntAlerts",
-    "AssemblyVersion": "1.4.1.22",
+    "AssemblyVersion": "1.4.1.23",
     "Punchline": "Notifies you when hunt trains are starting soon\nSupports NA/EU/OCE/JP",
     "Description": "Notifies you when hunt trains are starting soon\nSupports NA/EU/OCE/JP\n\nPrivate-use fork by PriestKos. Original plugin and idea by Asuna (https://projects.gamba.pro/Asuna/huntalerts) - do not use this fork, use https://puni.sh/api/repository/asuna instead.",
     "RepoUrl": "https://projects.gamba.pro/Asuna/HuntAlerts",
@@ -151,11 +151,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797948705,
-    "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.22/latest.zip",
-    "DownloadCount": 136
+    "LastUpdate": 1798286975,
+    "DownloadLinkInstall": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.23/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.23/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/HuntAlerts/releases/download/v1.4.1.23/latest.zip",
+    "DownloadCount": 137
   },
   {
     "Author": "PriestKos",
@@ -205,7 +205,7 @@
     "DownloadLinkInstall": "https://github.com/priestkos/MapParty14/releases/download/v0.2.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/priestkos/MapParty14/releases/download/v0.2.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/priestkos/MapParty14/releases/download/v0.2.0.0/latest.zip",
-    "DownloadCount": 0
+    "DownloadCount": 3
   },
   {
     "Author": "PriestKos",
