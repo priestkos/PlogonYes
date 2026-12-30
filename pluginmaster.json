@@ -3,9 +3,9 @@
     "Author": "PriestKos",
     "Name": "Atlas14",
     "InternalName": "Atlas14",
-    "AssemblyVersion": "0.1.0.4",
+    "AssemblyVersion": "0.1.0.5",
     "Punchline": "A flat, minimal map with search, filters, travel cards, world pins and Lifestream buttons.",
-    "Description": "Replaces the in-game map with a flat ImGui map: search, filters and presets, travel cards, world pins, per-icon settings, Lifestream buttons and window presets. With MappingTheRealm 2.0, preview a walking route to your flag using /atlas mtr preview. Open settings with /atlas.",
+    "Description": "Replaces the in-game map with a flat ImGui map: search, filters and presets, travel cards, world pins, per-icon settings, Lifestream buttons and window presets. With MappingTheRealm 2.0, preview a walking route to your flag using /atlas mtr preview. Open settings with /atlas to choose a theme and font independently.",
     "RepoUrl": "https://github.com/priestkos/Atlas14",
     "Tags": [
       "map",
@@ -21,10 +21,10 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798474385,
-    "DownloadLinkInstall": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.4/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.4/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.4/latest.zip",
+    "LastUpdate": 1798635261,
+    "DownloadLinkInstall": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Atlas14/releases/download/v0.1.0.5/latest.zip",
     "DownloadCount": 33
   },
   {
