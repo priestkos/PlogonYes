@@ -31,7 +31,7 @@
     "Author": "PriestKos",
     "Name": "Babel14",
     "InternalName": "Babel14",
-    "AssemblyVersion": "0.1.0.20",
+    "AssemblyVersion": "0.1.0.21",
     "Punchline": "Two-way chat translation powered by an LLM.",
     "Description": "Translate chat with OpenRouter, Command Code or a custom endpoint. Use /babel for the main window and /babel hud for the independent translation overlay. Compose and copy replies without posting to chat. Includes tone selection, Japanese romaji, a phrasebook, translation memory, request pacing and an optional Discord Bridge relay.",
     "RepoUrl": "https://github.com/priestkos/Babel14",
@@ -45,11 +45,11 @@
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798747483,
-    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.20/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.20/latest.zip",
-    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.20/latest.zip",
-    "DownloadCount": 205
+    "LastUpdate": 1798748550,
+    "DownloadLinkInstall": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.21/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.21/latest.zip",
+    "DownloadLinkTesting": "https://github.com/priestkos/Babel14/releases/download/v0.1.0.21/latest.zip",
+    "DownloadCount": 208
   },
   {
     "Author": "PriestKos",
